@@ -27,7 +27,7 @@ public class cartPage {
                 ".header-middle a.mini-cart-icon[href='https://ecom.gotechmasters.com/cart']"
         );
         new WebDriverWait(driver, Duration.ofSeconds(15))
-                .until(ExpectedConditions.visibilityOfElementLocated(cartHeading));
+                .until(ExpectedConditions.visibilityOfElementLocated(cartHeading));h
     }
 
     public boolean containsApple() {
