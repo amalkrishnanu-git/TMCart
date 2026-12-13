@@ -14,7 +14,7 @@ Feature: End-to-end shopping flow
     Then Cart page is displayed with the added product
     When User clicks on the Checkout button
     Then Checkout page is displayed
-    When User enters shipping details if needed
+    When User enters shipping details
       | name | email          | phone       | state  | city   | address | zip    |
       | Amal | amal@gmail.com | 94444444444 | Kerala | Kollam | Kollam  | 691100 |
     And User selects Cash on delivery
