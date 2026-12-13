@@ -30,9 +30,22 @@ shopPage shop;
         search.enterSearchTerm(searchTerm);
         search.clickSearchButton();
     }
+    @When("User clicks on the product")
+    public void user_clicks_on_the_product() {
+        search.clickProductName();
+    }
 
     @Then("Search results for {string} should be displayed")
     public void search_results_for_should_be_displayed(String searchTerm) {
         System.out.println("Search results for " + searchTerm + " are displayed");
+    }
+
+    @Then("Product details page is displayed")
+    public void productDetailsPageIsDisplayed() {
+        String expectedTitle = "Apple - TMCART";
+        String actualTitle = hooks.driver.getTitle();
+        if (actualTitle.equals(expectedTitle)) {
+            System.out.println("Product details page is displayed");
+        }
     }
 }

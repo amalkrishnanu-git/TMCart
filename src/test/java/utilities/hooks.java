@@ -21,12 +21,12 @@ public class hooks {
         System.out.println("Browser launched successfully");
     }
 
-    @After
-    public void closeBrowser() {
-        if (driver != null) {
-            driver.quit();
-            driver = null;
-            System.out.println("Browser closed successfully");
-        }
-    }
+//    @After
+//    public void closeBrowser() {
+//        if (driver != null) {
+//            driver.quit();
+//            driver = null;
+//            System.out.println("Browser closed successfully");
+//        }
+//    }
 }
