@@ -5,7 +5,7 @@ import org.openqa.selenium.WebDriver;
 
 public class productSearch {
     WebDriver driver;
-    By searchBar = By.xpath("/html/body/header/div[3]/div/div/div[2]/div[1]/form/input");
+    By searchBar = By.cssSelector("input.input-search-product[name='q']");
     public productSearch(WebDriver driver) {
         this.driver = driver;
     }

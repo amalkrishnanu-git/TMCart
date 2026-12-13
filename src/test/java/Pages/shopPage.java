@@ -8,8 +8,7 @@ public class shopPage {
 
     WebDriver driver;
 
-    // Shop menu locator
-    By shopButton = By.xpath("/html/body/header/div[4]/div/div/div[2]/div[2]/nav/ul/li[2]/a");
+    By shopButton = By.xpath("//a[@href='https://ecom.gotechmasters.com/products' and normalize-space()='Shop']");
 
     public shopPage(WebDriver driver) {
         this.driver = driver;
