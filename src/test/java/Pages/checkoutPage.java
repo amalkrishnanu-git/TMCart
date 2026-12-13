@@ -42,7 +42,7 @@ public class checkoutPage {
         return driver.getCurrentUrl().contains("checkout");
     }
 
-    public void fillAddressesIfNeeded(String name, String email, String phone, String state, String city, String address, String zip) {
+    public void fillAddresses(String name, String email, String phone, String state, String city, String address, String zip) {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
         if (driver.findElements(By.id("shipping_name")).size() > 0) {

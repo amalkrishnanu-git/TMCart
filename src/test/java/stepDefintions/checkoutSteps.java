@@ -31,10 +31,10 @@ public class checkoutSteps {
         System.out.println("Checkout page is displayed");
     }
 
-    @When("User enters shipping details if needed")
-    public void userEntersShippingDetailsIfNeeded(DataTable dataTable) {
+    @When("User enters shipping details")
+    public void userEntersShippingDetails(DataTable dataTable) {
         Map<String, String> data = dataTable.asMaps().get(0);
-        checkout.fillAddressesIfNeeded(
+        checkout.fillAddresses(
                 data.get("name"),
                 data.get("email"),
                 data.get("phone"),
