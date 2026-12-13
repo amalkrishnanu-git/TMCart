@@ -1,4 +1,3 @@
-
 package Pages;
 
 import org.openqa.selenium.By;
@@ -28,5 +27,6 @@ public class shopPage {
                 "arguments[0].click();",
                 driver.findElement(shopButton)
         );
+        wait.until(ExpectedConditions.urlContains("/products"));
     }
 }

@@ -13,7 +13,7 @@ public class productSearch {
 
     WebDriver driver;
 
-    By searchBar = By.cssSelector("input.input-search-product[name='q']");
+    By searchBar = By.cssSelector(".header-middle input.input-search-product[name='q']");
     By productName = By.cssSelector("h2 a[href='https://ecom.gotechmasters.com/products/apple']");
 
     public productSearch(WebDriver driver) {

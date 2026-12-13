@@ -7,6 +7,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.testng.Assert;
 import utilities.hooks;
 
 import java.util.Map;
@@ -38,7 +39,8 @@ public class loginSteps {
 
     @Then("User is logged in successfully")
     public void userIsLoggedInSuccessfully() {
-
+        Assert.assertNotNull(loginPage, "LoginPage was not initialized");
+        Assert.assertTrue(loginPage.isLoggedIn(), "User was not logged in. Current URL: " + driver.getCurrentUrl());
         System.out.println("Current URL: " + driver.getCurrentUrl());
         System.out.println("Page title: " + driver.getTitle());
     }

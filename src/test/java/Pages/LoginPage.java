@@ -45,12 +45,15 @@ public class LoginPage {
         );
     }
 
-    public void waitForLogin() {
-        new WebDriverWait(driver, Duration.ofSeconds(15))
-                .until(ExpectedConditions.not(ExpectedConditions.urlContains("/login")));
+    public void waitForLogin() {    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+        wait.until(ExpectedConditions.not(ExpectedConditions.urlContains("/login")));
     }
 
     public void clickLogin() {
-
+        clickSubmit();
+        waitForLogin();
+    }
+    public boolean isLoggedIn() {
+        return !driver.getCurrentUrl().contains("/login");
     }
 }

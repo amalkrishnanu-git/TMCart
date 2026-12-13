@@ -10,7 +10,7 @@ import java.time.Duration;
 
 public class cartPage {
     WebDriver driver;
-    private final By cartLink = By.cssSelector("a[href='https://ecom.gotechmasters.com/cart']");
+    private final By cartLink = By.cssSelector(".header-middle a.mini-cart-icon[href='https://ecom.gotechmasters.com/cart']");
     private final By cartHeading = By.xpath("//h1[normalize-space()='Your Cart']");
     private final By emptyCartMessage = By.xpath("//*[normalize-space()='Your cart is empty!']");
     private final By appleLink = By.cssSelector(".section--shopping-cart a[href='https://ecom.gotechmasters.com/products/apple']");
@@ -24,7 +24,7 @@ public class cartPage {
                 .until(ExpectedConditions.presenceOfElementLocated(cartLink));
         ((JavascriptExecutor) driver).executeScript(
                 "document.querySelector(arguments[0]).click();",
-                "a[href='https://ecom.gotechmasters.com/cart']"
+                ".header-middle a.mini-cart-icon[href='https://ecom.gotechmasters.com/cart']"
         );
         new WebDriverWait(driver, Duration.ofSeconds(15))
                 .until(ExpectedConditions.visibilityOfElementLocated(cartHeading));
