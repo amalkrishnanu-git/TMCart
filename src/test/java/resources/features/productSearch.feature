@@ -19,4 +19,3 @@ Feature: End-to-end shopping flow
       | Amal | amal@gmail.com | 94444444444 | Kerala | Kollam | Kollam  | 691100 |
     And User selects Cash on delivery
     Then Place Order button is displayed
-    dd
