@@ -22,6 +22,7 @@ public class loginSteps {
         driver.get("https://ecom.gotechmasters.com/login");
         hooks.acceptCookiesIfPresent();
         loginPage = new LoginPage(driver);
+        //ssss
 
     }
 
