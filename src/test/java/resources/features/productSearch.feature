@@ -1,7 +1,14 @@
-Feature: Product Search
-  Scenario: Search for a product
+Feature: End-to-end shopping flow
+  Scenario: Login, search for Apple, add it to cart, and open the cart
     Given User is on the home page
+    When User is in the login page
+    And User enters the valid credentials
+      | username       | password |
+      | amal@gmail.com | Amaltmcart@02   |
+    Then User is logged in successfully
     When User clicks on the Shop page
     And User enters "Apple" in the search bar
     And User clicks on the product
-    Then Product details page is displayed
+    And User clicks on Add to Cart
+    And User clicks on the Cart
+    Then Cart page is displayed with the added product

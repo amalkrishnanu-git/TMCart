@@ -2,7 +2,12 @@
 package Pages;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+import java.time.Duration;
 
 public class shopPage {
 
@@ -15,6 +20,13 @@ public class shopPage {
     }
 
     public void clickShop() {
-        driver.findElement(shopButton).click();
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+
+        wait.until(ExpectedConditions.presenceOfElementLocated(shopButton));
+
+        ((JavascriptExecutor) driver).executeScript(
+                "arguments[0].click();",
+                driver.findElement(shopButton)
+        );
     }
 }

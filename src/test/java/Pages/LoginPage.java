@@ -37,8 +37,20 @@ public class LoginPage {
     }
 
     public void clickSubmit() {
-        WebElement element = new WebDriverWait(driver, Duration.ofSeconds(15))
+        new WebDriverWait(driver, Duration.ofSeconds(15))
                 .until(ExpectedConditions.presenceOfElementLocated(submit));
-        ((JavascriptExecutor) driver).executeScript("arguments[0].click();", element);
+        ((JavascriptExecutor) driver).executeScript(
+                "document.querySelector(arguments[0]).click();",
+                "form[action='https://ecom.gotechmasters.com/login'] button[type='submit']"
+        );
+    }
+
+    public void waitForLogin() {
+        new WebDriverWait(driver, Duration.ofSeconds(15))
+                .until(ExpectedConditions.not(ExpectedConditions.urlContains("/login")));
+    }
+
+    public void clickLogin() {
+
     }
 }
